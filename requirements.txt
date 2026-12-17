@@ -1,0 +1,13 @@
+# Python 3.12 was used for the paper.
+# pymoo must be exactly this version (random streams and operators differ between versions).
+pymoo==0.6.1.6
+pymoode
+moocore
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+# Replace the unpinned lines with the exact versions used for the paper:
+#   pip freeze | grep -iE "^(pymoode|moocore|numpy|pandas|scipy|scikit-learn|matplotlib|joblib)=="

@@ -1,0 +1,136 @@
+~/KOA-Reproducibility-Package/code/analyze_normaliser.py:28: RuntimeWarning: invalid value encountered in scalar divide
+  B_better=diff.mean() > 0, rel_diff_pct=100 * diff.mean() / abs(v[A].mean())))
+~/KOA-Reproducibility-Package/code/analyze_normaliser.py:28: RuntimeWarning: divide by zero encountered in scalar divide
+  B_better=diff.mean() > 0, rel_diff_pct=100 * diff.mean() / abs(v[A].mean())))
+
+===== KOA-II-PopGuide-SF  vs  KOA-II-PopGuide   [DECISION]
+--- HV: KOA-II-PopGuide-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 3.1e-47 -> met
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3  0.5034  0.5034             0       1       tie
+  DTLZ5  0.1297  0.1297             0       1       tie
+ LSMOP5  0.3467  0.3467             0       1       tie
+   MaF2  0.2134  0.2134             0       1       tie
+   MaF5   47.79   47.79             0       1       tie
+   WFG2   59.43   59.43             0       1       tie
+   WFG3   5.589    5.63        0.7308       1       tie
+   WFG5   31.54   31.57       0.07821       1       tie
+   WFG7   35.44   35.44             0       1       tie
+   WFG8   26.22   26.22             0       1       tie
+--- IGDplus: KOA-II-PopGuide-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 1.2e-25 -> met
+problem   mean_A   mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3   0.2699   0.2699             0       1       tie
+  DTLZ5 0.006409 0.006409             0       1       tie
+ LSMOP5   0.2295   0.2295             0       1       tie
+   MaF2  0.02126  0.02126             0       1       tie
+   MaF5  0.07326  0.07326             0       1       tie
+   WFG2   0.0342  0.03485        -1.907       1       tie
+   WFG3  0.08231  0.08116         1.396 0.09301       tie
+   WFG5    0.126   0.1253        0.5343  0.7229       tie
+   WFG7  0.08225  0.08237       -0.1495       1       tie
+   WFG8   0.3649   0.3649     0.0006945       1       tie
+--- IGD: KOA-II-PopGuide-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 3.5e-23
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3  0.2992  0.2992             0       1       tie
+  DTLZ5 0.01097 0.01097             0       1       tie
+ LSMOP5  0.3637  0.3637             0       1       tie
+   MaF2 0.03309 0.03309             0       1       tie
+   MaF5   0.269   0.269             0       1       tie
+   WFG2  0.2362  0.2357        0.2179       1       tie
+   WFG3  0.1042  0.1037        0.5008       1       tie
+   WFG5  0.2223  0.2232       -0.4073       1       tie
+   WFG7  0.2062  0.2059        0.1384       1       tie
+   WFG8  0.4216  0.4217      -0.01114       1       tie
+
+===== NSGA3-DE-SF  vs  NSGA3-DE   [reported only]
+--- HV: NSGA3-DE-SF W/T/L 1/9/0; pooled median rel. diff +nan%; non-inferiority (margin 1%) p = nan
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3       0       0           NaN       1       tie
+  DTLZ5  0.1275  0.1283        0.6433 0.00345       win
+ LSMOP5  0.3656  0.3225        -11.78       1       tie
+   MaF2  0.2027  0.2025       -0.1037       1       tie
+   MaF5   46.07   46.06      -0.02518       1       tie
+   WFG2   58.55   58.56       0.03023       1       tie
+   WFG3   4.968   4.948       -0.4032       1       tie
+   WFG5   30.62   30.64       0.09547       1       tie
+   WFG7   34.37    34.4       0.08481       1       tie
+   WFG8   23.55   23.54      -0.02037       1       tie
+--- IGDplus: NSGA3-DE-SF W/T/L 0/9/1; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.098
+problem   mean_A   mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3    68.64    73.78         -7.49 0.04286      loss
+  DTLZ5 0.009435 0.009032         4.271       1       tie
+ LSMOP5   0.1625   0.1968        -21.14       1       tie
+   MaF2  0.03399  0.03413       -0.3919       1       tie
+   MaF5   0.1099   0.1101       -0.1367       1       tie
+   WFG2  0.05497  0.05524        -0.488       1       tie
+   WFG3   0.1819   0.1836       -0.9263       1       tie
+   WFG5   0.1508    0.151       -0.1221       1       tie
+   WFG7   0.1053   0.1047         0.576       1       tie
+   WFG8     0.46   0.4621       -0.4401       1       tie
+--- IGD: NSGA3-DE-SF W/T/L 0/9/1; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.034
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3   68.64   73.78         -7.49 0.04286      loss
+  DTLZ5 0.01237  0.0122         1.358       1       tie
+ LSMOP5  0.4318  0.4681        -8.411       1       tie
+   MaF2 0.04002 0.04019       -0.4235       1       tie
+   MaF5  0.2856  0.2863       -0.2399       1       tie
+   WFG2  0.2402  0.2391        0.4727       1       tie
+   WFG3  0.1933  0.1953        -1.078       1       tie
+   WFG5  0.2284  0.2282       0.07995       1       tie
+   WFG7  0.2145  0.2124        0.9594  0.6592       tie
+   WFG8  0.5013  0.5032       -0.3888       1       tie
+
+===== KOA-II-PopGuide  vs  NSGA3-DE   [reported only]
+--- HV: KOA-II-PopGuide W/T/L 9/1/0; pooled median rel. diff +nan%; non-inferiority (margin 1%) p = nan
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3       0  0.5034           inf 2.458e-05       win
+  DTLZ5  0.1275  0.1297         1.739 2.794e-08       win
+ LSMOP5  0.3656  0.3467         -5.16       0.7       tie
+   MaF2  0.2027  0.2134         5.262 1.863e-08       win
+   MaF5   46.07   47.79         3.724 1.863e-08       win
+   WFG2   58.55   59.43         1.509 1.863e-08       win
+   WFG3   4.968   5.589         12.51 1.863e-08       win
+   WFG5   30.62   31.54         3.035 1.863e-08       win
+   WFG7   34.37   35.44         3.106 1.863e-08       win
+   WFG8   23.55   26.22         11.35 1.863e-08       win
+--- IGDplus: KOA-II-PopGuide W/T/L 9/1/0; pooled median rel. diff +32.432%; non-inferiority (margin 1%) p = 8.9e-38
+problem   mean_A   mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3    68.64   0.2699         99.61 1.863e-08       win
+  DTLZ5 0.009435 0.006409         32.07 1.863e-08       win
+ LSMOP5   0.1625   0.2295        -41.26    0.2534       tie
+   MaF2  0.03399  0.02126         37.46 1.863e-08       win
+   MaF5   0.1099  0.07326         33.36 1.863e-08       win
+   WFG2  0.05497   0.0342         37.79 1.863e-08       win
+   WFG3   0.1819  0.08231         54.75 1.863e-08       win
+   WFG5   0.1508    0.126         16.47 1.863e-08       win
+   WFG7   0.1053  0.08225         21.92 1.863e-08       win
+   WFG8     0.46   0.3649         20.67 1.863e-08       win
+--- IGD: KOA-II-PopGuide W/T/L 8/2/0; pooled median rel. diff +8.331%; non-inferiority (margin 1%) p = 2e-40
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3   68.64  0.2992         99.56 1.863e-08       win
+  DTLZ5 0.01237 0.01097         11.29 0.0001491       win
+ LSMOP5  0.4318  0.3637         15.77   0.06907       tie
+   MaF2 0.04002 0.03309         17.32 1.863e-08       win
+   MaF5  0.2856   0.269         5.829 1.863e-08       win
+   WFG2  0.2402  0.2362         1.664    0.4522       tie
+   WFG3  0.1933  0.1042         46.06 1.863e-08       win
+   WFG5  0.2284  0.2223         2.662 1.105e-05       win
+   WFG7  0.2145  0.2062         3.846  1.77e-07       win
+   WFG8  0.5013  0.4216         15.89 1.863e-08       win
+
+VERDICT point 4: ADOPT the scale-free normaliser in the frozen core
+=== invariance ===
+WFG4   seed 2  KOA-II-PopGuide-SF   factors 2^k  -> differs from gen 1
+WFG4   seed 2  KOA-II-PopGuide-SF   factors 1e3  -> differs from gen 1
+WFG4   seed 3  KOA-II-PopGuide      factors 2^k  -> differs from gen 1
+WFG4   seed 3  KOA-II-PopGuide      factors 1e3  -> differs from gen 1
+WFG4   seed 3  KOA-II-PopGuide-SF   factors 2^k  -> differs from gen 1
+WFG4   seed 3  KOA-II-PopGuide-SF   factors 1e3  -> differs from gen 1
+
+scale-free + power-of-two factors bit-identical in all runs: False
+  KOA-II-PopGuide      factors 2^k : 0/15 runs identical
+  KOA-II-PopGuide      factors 1e3 : 0/15 runs identical
+  KOA-II-PopGuide-SF   factors 2^k : 0/15 runs identical
+  KOA-II-PopGuide-SF   factors 1e3 : 0/15 runs identical
+=== git ===
+31aa8af 2026-11-27 16:56:39 +0000 Point 4 pre-registration and scale-free normaliser
+a60ba9a 2026-11-27 15:10:57 +0000 E2 results and E2b addendum (before E2b run)

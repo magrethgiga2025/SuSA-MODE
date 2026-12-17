@@ -1,0 +1,11 @@
+problem         front     init pop      final F
+DTLZ3            same         same         same   front points 136 / 136
+DTLZ5            same         same         same   front points 10201 / 10201
+WFG2     DIFF (872ff64784 / 6b88626587)         same         same   front points 136 / 136
+WFG3     DIFF (7d180b7f79 / 4ecc21ba7e)         same         same   front points 136 / 136
+WFG5     DIFF (d3a91a57c3 / a43699a934)         same         same   front points 136 / 136
+WFG7     DIFF (56c5fb6482 / 16d1adf672)         same         same   front points 136 / 136
+WFG8     DIFF (6860ae45cc / 90320522f5)         same         same   front points 136 / 136
+LSMOP5           same         same         same   front points 2016 / 2016
+MaF2             same         same         same   front points 2000 / 2000
+MaF5             same         same         same   front points 2000 / 2000

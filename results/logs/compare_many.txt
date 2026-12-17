@@ -1,0 +1,13 @@
+WFG4 rows old/new: 1080 1080
+
+===== WFG4 HV: KOA rank among 9 (old -> new), and KOA W/T/L vs the 8 baselines (p<0.05, unadjusted)
+  M= 3  old: rank 2, W/T/L 7/0/1, KOA mean 34.41   |   new: rank 2, W/T/L 7/0/1, KOA mean 35.15
+  M= 5  old: rank 2, W/T/L 6/2/0, KOA mean 2956   |   new: rank 1, W/T/L 8/0/0, KOA mean 4691
+  M= 8  old: rank 1, W/T/L 8/0/0, KOA mean 1.031e+06   |   new: rank 1, W/T/L 8/0/0, KOA mean 1.926e+07
+  M=10  old: rank 2, W/T/L 5/3/0, KOA mean 1.021e+07   |   new: rank 1, W/T/L 8/0/0, KOA mean 8.592e+09
+
+===== WFG4 IGD: KOA rank among 9 (old -> new), and KOA W/T/L vs the 8 baselines (p<0.05, unadjusted)
+  M= 3  old: rank 2, W/T/L 5/3/0, KOA mean 0.2141   |   new: rank 1, W/T/L 8/0/0, KOA mean 0.2034
+  M= 5  old: rank 4, W/T/L 3/3/2, KOA mean 1.296   |   new: rank 4, W/T/L 5/0/3, KOA mean 1.199
+  M= 8  old: rank 5, W/T/L 4/0/4, KOA mean 3.788   |   new: rank 4, W/T/L 5/0/3, KOA mean 3.423
+  M=10  old: rank 1, W/T/L 7/1/0, KOA mean 4.759   |   new: rank 1, W/T/L 8/0/0, KOA mean 4.559

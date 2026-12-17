@@ -1,0 +1,26 @@
+POINT 14: AFFG DESIGN CHOICE (PREREGISTRATION_PILOT.md)
+
+Mean gain in Nogueira stability at matched sizes over the core, averaged over the pilot datasets;
+test_error_ok = median knee test error not worse than the core by more than 1 point on every pilot dataset.
+
+                                      stability_gain  test_error_ok
+SuSA-MODE+AFFG-filter-sc-0.2-0.05             0.0031          False
+SuSA-MODE+AFFG-filter-sc-0.05-0.05           -0.0015          False
+SuSA-MODE+AFFG-filter-sc-0.2-0.1             -0.0021          False
+SuSA-MODE+AFFG-filter-band-0.1-0.1           -0.0044          False
+SuSA-MODE+AFFG-filter-raw-0.05-0.05          -0.0046          False
+SuSA-MODE+AFFG-filter-band-0.1-0.05          -0.0090          False
+SuSA-MODE+AFFG-filter-sc-0.2-0.2             -0.0094          False
+SuSA-MODE+AFFG-filter-band-0.2-0.1           -0.0099           True
+SuSA-MODE+AFFG-filter-band-0.05-0.2          -0.0110          False
+SuSA-MODE+AFFG-filter-band-0.05-0.05         -0.0110          False
+SuSA-MODE+AFFG-filter-raw-0.05-0.2           -0.0111          False
+SuSA-MODE+AFFG-filter-raw-0.05-0.1           -0.0122          False
+SuSA-MODE+AFFG-filter-sc-0.1-0.1             -0.0126           True
+SuSA-MODE+AFFG-filter-raw-0.1-0.2            -0.0131          False
+SuSA-MODE+AFFG-filter-sc-0.05-0.1            -0.0134          False
+
+CHOSEN DESIGN: SuSA-MODE+AFFG-filter-band-0.2-0.1  (stability gain -0.0099)
+NOTE: no design improved stability on the pilot datasets; the choice goes to point 15 as is.
+
+Per-dataset values of the core and the chosen design are in results/fs2_pilot_summary.csv.

@@ -1,0 +1,219 @@
+3600 successful runs, 10 problems; runs per configuration:
+algorithm
+KOA-S                300
+KOA-II               300
+KOA-S-ArchG-PopR2    300
+KOA-S-PopG-ArchR2    300
+KOA-S-NoArchive      300
+KOA-S-DEonly         300
+KOA-S-SBXonly        300
+KOA-S-NoAdapt        300
+
+PRE-REGISTERED DECISION RULES (PREREGISTRATION_E2.md), primary indicators HV and IGD+
+
+[Rule 1] HV: rank KOA-S 5.40 vs KOA 2.90; KOA-S vs KOA W/T/L 0/9/1 -> not met
+[Rule 1] IGDplus: rank KOA-S 5.40 vs KOA 2.90; KOA-S vs KOA W/T/L 0/8/2 -> not met
+  VERDICT: KEEP KOA (KOA-S not shown to be no worse)
+
+[Rule 2] SBX (variant without SBX): HV: rank without 5.90 vs KOA-S 5.40; KOA-S W/T/L 2/8/0 -> necessary
+[Rule 2] SBX (variant without SBX): IGDplus: rank without 5.70 vs KOA-S 5.40; KOA-S W/T/L 2/8/0 -> necessary
+  VERDICT for SBX (variant without SBX): NECESSARY
+
+[Rule 2] archive-guided DE (variant without DE): HV: rank without 6.00 vs KOA-S 5.40; KOA-S W/T/L 4/4/2 -> necessary
+[Rule 2] archive-guided DE (variant without DE): IGDplus: rank without 4.50 vs KOA-S 5.40; KOA-S W/T/L 3/4/3 -> not shown necessary
+  VERDICT for archive-guided DE (variant without DE): PARTIAL (necessary on one primary indicator only)
+
+[Rule 2] survival-based F/CR adaptation (fixed F=0.5, CR=0.9): HV: rank without 5.60 vs KOA-S 5.40; KOA-S W/T/L 6/0/4 -> necessary
+[Rule 2] survival-based F/CR adaptation (fixed F=0.5, CR=0.9): IGDplus: rank without 5.90 vs KOA-S 5.40; KOA-S W/T/L 3/5/2 -> necessary
+  VERDICT for survival-based F/CR adaptation (fixed F=0.5, CR=0.9): NECESSARY
+
+[Rule 2] archive as source of the DE guide: HV: rank without 2.60 vs KOA-S 5.40; KOA-S W/T/L 0/10/0 -> not shown necessary
+[Rule 2] archive as source of the DE guide: IGDplus: rank without 3.50 vs KOA-S 5.40; KOA-S W/T/L 0/10/0 -> not shown necessary
+  VERDICT for archive as source of the DE guide: NOT NECESSARY
+
+[Rule 2] archive in the second difference vector x_r2: HV: rank without 3.90 vs KOA-S 5.40; KOA-S W/T/L 0/10/0 -> not shown necessary
+[Rule 2] archive in the second difference vector x_r2: IGDplus: rank without 4.30 vs KOA-S 5.40; KOA-S W/T/L 0/10/0 -> not shown necessary
+  VERDICT for archive in the second difference vector x_r2: NOT NECESSARY
+
+[Rule 2] archive in reproduction at all (both uses): HV: rank without 3.70 vs KOA-S 5.40; KOA-S W/T/L 0/10/0 -> not shown necessary
+[Rule 2] archive in reproduction at all (both uses): IGDplus: rank without 3.80 vs KOA-S 5.40; KOA-S W/T/L 0/10/0 -> not shown necessary
+  VERDICT for archive in reproduction at all (both uses): NOT NECESSARY
+
+Consequences fixed in advance (revision plan, point 3):
+  - DE not necessary  -> drop archive-guided DE and claim C1; paper rests on C2.
+  - adaptation not necessary -> remove it; report the success-signal study only as an experimental study.
+  - SBX not necessary -> keep the DE-only core.
+  - archive helps in neither role -> draw guides from the population; keep the archive only for AFFG.
+
+=== E2b ===
+algorithm
+KOA-II             300
+KOA-II-PopGuide    300 
+
+--- HV: avg rank NoArchive 1.60 vs KOA 1.40; NoArchive W/T/L 0/10/0 -> not met
+problem  mean_KOA  mean_NoArch  p_holm    A12 outcome
+  DTLZ3    0.4624       0.5034       1   0.49     tie
+  DTLZ5    0.1298       0.1297       1 0.4644     tie
+ LSMOP5    0.3829       0.3467       1 0.4267     tie
+   MaF2    0.2133       0.2134       1 0.5544     tie
+   MaF5     47.79        47.79       1 0.5511     tie
+   WFG2     59.44        59.43       1 0.4467     tie
+   WFG3      6.13        6.087  0.1454    0.3     tie
+   WFG5      32.5        32.48       1 0.4878     tie
+   WFG7     35.45        35.44       1 0.4311     tie
+   WFG8     25.72        26.22  0.4704 0.5733     tie
+--- IGDplus: avg rank NoArchive 1.40 vs KOA 1.60; NoArchive W/T/L 0/10/0 -> met
+problem  mean_KOA  mean_NoArch  p_holm    A12 outcome
+  DTLZ3    0.3388       0.2699       1 0.4756     tie
+  DTLZ5  0.006451     0.006409       1 0.4922     tie
+ LSMOP5    0.2071       0.2295       1 0.4422     tie
+   MaF2   0.02147      0.02126       1 0.6211     tie
+   MaF5   0.07332      0.07326       1 0.5656     tie
+   WFG2   0.06506      0.06466       1 0.5233     tie
+   WFG3   0.08152      0.08486  0.2945 0.3444     tie
+   WFG5    0.1354       0.1357       1 0.4778     tie
+   WFG7   0.08298      0.08338       1 0.4311     tie
+   WFG8    0.3856       0.3615  0.2085 0.6278     tie
+--- IGD: avg rank NoArchive 1.50 vs KOA 1.50; NoArchive W/T/L 0/10/0
+problem  mean_KOA  mean_NoArch  p_holm    A12 outcome
+  DTLZ3    0.3669       0.2992       1 0.4811     tie
+  DTLZ5   0.01111      0.01097       1 0.5244     tie
+ LSMOP5    0.3243       0.3637       1 0.4211     tie
+   MaF2   0.03325      0.03309  0.7035 0.6044     tie
+   MaF5    0.2689        0.269       1 0.4711     tie
+   WFG2    0.1626       0.1644       1   0.42     tie
+   WFG3    0.1036       0.1083  0.3839 0.3367     tie
+   WFG5    0.2231       0.2233       1 0.4222     tie
+   WFG7    0.2122       0.2121       1 0.5456     tie
+   WFG8    0.4326       0.4146  0.2341 0.6078     tie
+
+VERDICT E2b: KEEP KOA unchanged
+
+E2 Friedman tests (context):
+           friedman_stat  friedman_p
+indicator                           
+HV                 22.33    0.002225
+IGD                6.033      0.5359
+IGDplus            13.83     0.05423
+
+=== P4 ===
+/home/rs_mir_magreth/KOA-Reproducibility-Package/code/analyze_normaliser.py:28: RuntimeWarning: invalid value encountered in scalar divide
+  B_better=diff.mean() > 0, rel_diff_pct=100 * diff.mean() / abs(v[A].mean())))
+/home/rs_mir_magreth/KOA-Reproducibility-Package/code/analyze_normaliser.py:28: RuntimeWarning: divide by zero encountered in scalar divide
+  B_better=diff.mean() > 0, rel_diff_pct=100 * diff.mean() / abs(v[A].mean())))
+
+===== KOA-II-PopGuide-SF  vs  KOA-II-PopGuide   [DECISION]
+--- HV: KOA-II-PopGuide-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 4.5e-19 -> met
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3  0.5034  0.4548        -9.657       1       tie
+  DTLZ5  0.1297  0.1301        0.3416 0.06195       tie
+ LSMOP5  0.3467  0.3724         7.418       1       tie
+   MaF2  0.2134  0.2132      -0.06688  0.3954       tie
+   MaF5   47.79   47.79     -0.001599       1       tie
+   WFG2   59.43   59.42      -0.02194       1       tie
+   WFG3   6.087   6.096        0.1493       1       tie
+   WFG5   32.48   32.52        0.1096  0.7028       tie
+   WFG7   35.44   35.44       0.01946       1       tie
+   WFG8   26.22   25.96       -0.9961  0.2789       tie
+--- IGDplus: KOA-II-PopGuide-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.00013 -> met
+problem   mean_A   mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3   0.2699   0.4044        -49.85       1       tie
+  DTLZ5 0.006409 0.006227         2.845       1       tie
+ LSMOP5   0.2295   0.2126         7.366       1       tie
+   MaF2  0.02126  0.02141       -0.7273   0.564       tie
+   MaF5  0.07326  0.07334       -0.1097   0.586       tie
+   WFG2  0.06466  0.06516       -0.7817       1       tie
+   WFG3  0.08486  0.08218         3.153       1       tie
+   WFG5   0.1357   0.1351        0.4331  0.4265       tie
+   WFG7  0.08338  0.08322        0.1828       1       tie
+   WFG8   0.3615    0.371        -2.628       1       tie
+--- IGD: KOA-II-PopGuide-SF W/T/L 0/10/0; pooled median rel. diff +0.017%; non-inferiority (margin 1%) p = 7e-06
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3  0.2992  0.4395        -46.86       1       tie
+  DTLZ5 0.01097 0.01099       -0.1517       1       tie
+ LSMOP5  0.3637  0.3564          1.99       1       tie
+   MaF2 0.03309 0.03313       -0.1393       1       tie
+   MaF5   0.269   0.269     -0.009596       1       tie
+   WFG2  0.1644  0.1638        0.3197       1       tie
+   WFG3  0.1083   0.104             4   0.961       tie
+   WFG5  0.2233  0.2232       0.06895       1       tie
+   WFG7  0.2121  0.2121       0.01318       1       tie
+   WFG8  0.4146  0.4223        -1.857       1       tie
+
+===== NSGA3-DE-SF  vs  NSGA3-DE   [reported only]
+--- HV: NSGA3-DE-SF W/T/L 1/9/0; pooled median rel. diff +nan%; non-inferiority (margin 1%) p = nan
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3       0       0           NaN       1       tie
+  DTLZ5  0.1275  0.1283        0.6433 0.00345       win
+ LSMOP5  0.3656  0.3225        -11.78       1       tie
+   MaF2  0.2027  0.2025       -0.1037       1       tie
+   MaF5   46.07   46.06      -0.02518       1       tie
+   WFG2   58.55   58.56       0.03023       1       tie
+   WFG3   5.378   5.361       -0.3114       1       tie
+   WFG5    31.6   31.58      -0.07572       1       tie
+   WFG7   34.37    34.4       0.08481       1       tie
+   WFG8   23.55   23.54      -0.02037       1       tie
+--- IGDplus: NSGA3-DE-SF W/T/L 0/9/1; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.088
+problem   mean_A   mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3    68.64    73.78         -7.49 0.04286      loss
+  DTLZ5 0.009435 0.009032         4.271       1       tie
+ LSMOP5   0.1625   0.1968        -21.14       1       tie
+   MaF2  0.03399  0.03413       -0.3919       1       tie
+   MaF5   0.1099   0.1101       -0.1367       1       tie
+   WFG2  0.09259  0.09259     -0.005497       1       tie
+   WFG3   0.1851   0.1859       -0.4395       1       tie
+   WFG5   0.1552   0.1557       -0.2698       1       tie
+   WFG7   0.1084   0.1078         0.575       1       tie
+   WFG8   0.4556   0.4574       -0.3917       1       tie
+--- IGD: NSGA3-DE-SF W/T/L 0/9/1; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.04
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3   68.64   73.78         -7.49 0.04286      loss
+  DTLZ5 0.01237  0.0122         1.358       1       tie
+ LSMOP5  0.4318  0.4681        -8.411       1       tie
+   MaF2 0.04002 0.04019       -0.4235       1       tie
+   MaF5  0.2856  0.2863       -0.2399       1       tie
+   WFG2  0.1722  0.1736        -0.841       1       tie
+   WFG3  0.1968  0.1984       -0.8119       1       tie
+   WFG5  0.2271  0.2273      -0.08102       1       tie
+   WFG7  0.2197   0.219        0.3425  0.9036       tie
+   WFG8  0.4919  0.4939       -0.3985       1       tie
+
+===== KOA-II-PopGuide  vs  NSGA3-DE   [reported only]
+--- HV: KOA-II-PopGuide W/T/L 9/1/0; pooled median rel. diff +nan%; non-inferiority (margin 1%) p = nan
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3       0  0.5034           inf 2.458e-05       win
+  DTLZ5  0.1275  0.1297         1.739 2.794e-08       win
+ LSMOP5  0.3656  0.3467         -5.16       0.7       tie
+   MaF2  0.2027  0.2134         5.262 1.863e-08       win
+   MaF5   46.07   47.79         3.724 1.863e-08       win
+   WFG2   58.55   59.43         1.509 1.863e-08       win
+   WFG3   5.378   6.087         13.18 1.863e-08       win
+   WFG5    31.6   32.48         2.775 1.863e-08       win
+   WFG7   34.37   35.44         3.106 1.863e-08       win
+   WFG8   23.55   26.22         11.35 1.863e-08       win
+--- IGDplus: KOA-II-PopGuide W/T/L 9/1/0; pooled median rel. diff +30.967%; non-inferiority (margin 1%) p = 1.1e-37
+problem   mean_A   mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3    68.64   0.2699         99.61 1.863e-08       win
+  DTLZ5 0.009435 0.006409         32.07 1.863e-08       win
+ LSMOP5   0.1625   0.2295        -41.26    0.2534       tie
+   MaF2  0.03399  0.02126         37.46 1.863e-08       win
+   MaF5   0.1099  0.07326         33.36 1.863e-08       win
+   WFG2  0.09259  0.06466         30.17 1.863e-08       win
+   WFG3   0.1851  0.08486         54.16 1.863e-08       win
+   WFG5   0.1552   0.1357         12.59 1.863e-08       win
+   WFG7   0.1084  0.08338         23.12 1.863e-08       win
+   WFG8   0.4556   0.3615         20.67 1.863e-08       win
+--- IGD: KOA-II-PopGuide W/T/L 10/0/0; pooled median rel. diff +8.674%; non-inferiority (margin 1%) p = 6.7e-43
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3   68.64  0.2992         99.56 1.863e-08       win
+  DTLZ5 0.01237 0.01097         11.29 0.0001491       win
+ LSMOP5  0.4318  0.3637         15.77   0.03454       win
+   MaF2 0.04002 0.03309         17.32 1.863e-08       win
+   MaF5  0.2856   0.269         5.829 1.863e-08       win
+   WFG2  0.1722  0.1644         4.534 0.0001491       win
+   WFG3  0.1968  0.1083         44.96 1.863e-08       win
+   WFG5  0.2271  0.2233         1.661  3.33e-06       win
+   WFG7  0.2197  0.2121         3.458 1.863e-08       win
+   WFG8  0.4919  0.4146         15.72 1.863e-08       win
+
+VERDICT point 4: ADOPT the scale-free normaliser in the frozen core

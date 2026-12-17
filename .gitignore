@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+# large run outputs (archived separately, see README)
+results/e3_F/
+results/e4_X/
+results/e4_trace/
+results/e5_F/
+results/e5_fronts/
+results/fs2_main/
+results/fs2_pilot/
+results/figures/
+supplement/
+# downloaded feature-selection datasets
+data_fs/
+code/data_fs/
+.env

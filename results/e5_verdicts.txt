@@ -1,0 +1,173 @@
+
+[main] HV: Friedman p = 1.06e-17, n = 16 rows, k = 16, Nemenyi CD = 5.77
+  algorithm        rank   W/T/L    p_Holm(vs core)  Bayes P(core better / equal / other better)
+  SMS-EMOA          3.06    4/ 5/ 7           1        0.29 / 0.39 / 0.32
+  SuSA-MODE         3.44   control
+  RVEA-iGNG         4.25    5/ 7/ 4           1        0.03 / 0.67 / 0.30
+  LMPFE             5.00    6/ 6/ 4           1        0.47 / 0.33 / 0.20
+  AR-MOEA           6.00    8/ 6/ 2       0.512        0.74 / 0.11 / 0.16
+  PREA              7.50    6/ 5/ 5       0.079        0.78 / 0.09 / 0.14
+  NSGA-III          8.12   12/ 4/ 0      0.0321        0.94 / 0.06 / 0.00
+  AGE-MOEA2         8.69   12/ 4/ 0      0.0127        0.95 / 0.03 / 0.02
+  RVEA              9.50   13/ 3/ 0     0.00253        0.99 / 0.00 / 0.00
+  MOEA/D           10.25   13/ 2/ 1    0.000466        0.99 / 0.00 / 0.01
+  NSGA3-DE-SF      10.62   13/ 2/ 1    0.000195        1.00 / 0.00 / 0.00
+  NSGA-II          10.88   14/ 1/ 1    0.000109        1.00 / 0.00 / 0.00
+  GDE3             11.00   15/ 0/ 1    8.44e-05        1.00 / 0.00 / 0.00
+  MOEA/D-DE        11.94   13/ 1/ 2    5.75e-06        0.99 / 0.00 / 0.01
+  MOEA/D-FRRMAB    12.69   14/ 1/ 1    5.46e-07        1.00 / 0.00 / 0.00
+  CMOPSO           13.06   16/ 0/ 0    1.62e-07        1.00 / 0.00 / 0.00
+
+[main] IGDplus: Friedman p = 1.59e-13, n = 16 rows, k = 16, Nemenyi CD = 5.77
+  algorithm        rank   W/T/L    p_Holm(vs core)  Bayes P(core better / equal / other better)
+  SMS-EMOA          3.75    7/ 4/ 5           1        0.73 / 0.00 / 0.27
+  SuSA-MODE         3.88   control
+  RVEA-iGNG         4.94    4/ 7/ 5           1        0.86 / 0.00 / 0.14
+  LMPFE             5.31    6/ 5/ 5           1        0.88 / 0.00 / 0.12
+  AR-MOEA           6.75    7/ 6/ 3       0.351        0.94 / 0.00 / 0.06
+  NSGA-III          7.56   12/ 3/ 1       0.142        1.00 / 0.00 / 0.00
+  PREA              7.88    4/ 6/ 6       0.105        0.97 / 0.00 / 0.03
+  AGE-MOEA2         9.00    9/ 6/ 1      0.0163        1.00 / 0.00 / 0.00
+  RVEA              9.12   12/ 4/ 0      0.0145        1.00 / 0.00 / 0.00
+  MOEA/D            9.62   12/ 2/ 2     0.00572        1.00 / 0.00 / 0.00
+  NSGA-II          10.12   14/ 1/ 1     0.00212        1.00 / 0.00 / 0.00
+  GDE3             10.19   15/ 1/ 0     0.00212        1.00 / 0.00 / 0.00
+  NSGA3-DE-SF      10.19   13/ 2/ 1     0.00212        1.00 / 0.00 / 0.00
+  MOEA/D-DE        11.75   13/ 1/ 2    3.76e-05        1.00 / 0.00 / 0.00
+  MOEA/D-FRRMAB    12.06   14/ 1/ 1    1.61e-05        1.00 / 0.00 / 0.00
+  CMOPSO           13.88   16/ 0/ 0    4.25e-08        1.00 / 0.00 / 0.00
+
+[main] IGD: Friedman p = 3.94e-11, n = 16 rows, k = 16, Nemenyi CD = 5.77
+  algorithm        rank   W/T/L    p_Holm(vs core)  Bayes P(core better / equal / other better)
+  SuSA-MODE         3.12   control
+  AR-MOEA           5.25    4/ 8/ 4       0.317        0.86 / 0.01 / 0.13
+  LMPFE             5.50    7/ 7/ 2       0.317        0.95 / 0.00 / 0.05
+  RVEA-iGNG         6.06    8/ 6/ 2       0.243        0.97 / 0.00 / 0.03
+  NSGA-III          6.31    7/ 9/ 0       0.233        1.00 / 0.00 / 0.00
+  SMS-EMOA          7.31   11/ 3/ 2      0.0643        1.00 / 0.00 / 0.00
+  AGE-MOEA2         8.62   11/ 4/ 1     0.00651        1.00 / 0.00 / 0.00
+  RVEA              9.00   13/ 3/ 0     0.00338        1.00 / 0.00 / 0.00
+  MOEA/D            9.06   11/ 4/ 1     0.00336        1.00 / 0.00 / 0.00
+  NSGA3-DE-SF       9.12   13/ 2/ 1     0.00328        1.00 / 0.00 / 0.00
+  PREA              9.25    9/ 5/ 2     0.00274        0.99 / 0.00 / 0.01
+  GDE3              9.81   14/ 1/ 1    0.000781        1.00 / 0.00 / 0.00
+  NSGA-II           9.88   13/ 3/ 0    0.000728        1.00 / 0.00 / 0.00
+  MOEA/D-FRRMAB    12.50   14/ 0/ 2    3.32e-07        1.00 / 0.00 / 0.00
+  CMOPSO           12.56   16/ 0/ 0    2.89e-07        1.00 / 0.00 / 0.00
+  MOEA/D-DE        12.62   13/ 1/ 2    2.49e-07        1.00 / 0.00 / 0.00
+
+[many] HV: Friedman p = 5.87e-28, n = 16 rows, k = 16, Nemenyi CD = 5.77
+  algorithm        rank   W/T/L    p_Holm(vs core)  Bayes P(core better / equal / other better)
+  SuSA-MODE         2.75   control
+  PREA              3.69    5/ 5/ 6       0.871        0.11 / 0.04 / 0.85
+  RVEA-iGNG         4.06    8/ 6/ 2       0.871        0.21 / 0.02 / 0.77
+  AR-MOEA           5.25   10/ 6/ 0        0.55        0.98 / 0.01 / 0.02
+  LMPFE             5.25    9/ 6/ 1        0.55        0.95 / 0.01 / 0.04
+  NSGA-III          6.06   11/ 5/ 0       0.245        0.98 / 0.00 / 0.02
+  RVEA              6.69   12/ 4/ 0       0.116        1.00 / 0.00 / 0.00
+  AGE-MOEA2         7.25   11/ 5/ 0      0.0526        0.99 / 0.00 / 0.01
+  SMS-EMOA          8.00    9/ 5/ 2      0.0145        1.00 / 0.00 / 0.00
+  MOEA/D            9.69   12/ 4/ 0    0.000339        1.00 / 0.00 / 0.00
+  NSGA3-DE-SF      11.25   13/ 3/ 0    4.42e-06        1.00 / 0.00 / 0.00
+  MOEA/D-DE        11.44   12/ 4/ 0     2.7e-06        1.00 / 0.00 / 0.00
+  MOEA/D-FRRMAB    12.50   13/ 3/ 0    8.33e-08        1.00 / 0.00 / 0.00
+  NSGA-II          12.69   12/ 4/ 0    4.62e-08        1.00 / 0.00 / 0.00
+  GDE3             13.97   13/ 3/ 0    3.71e-10        1.00 / 0.00 / 0.00
+  CMOPSO           15.47   13/ 3/ 0    6.23e-13        1.00 / 0.00 / 0.00
+
+[many] IGDplus: Friedman p = 5.99e-24, n = 16 rows, k = 16, Nemenyi CD = 5.77
+  algorithm        rank   W/T/L    p_Holm(vs core)  Bayes P(core better / equal / other better)
+  SuSA-MODE         3.62   control
+  PREA              4.00    5/ 4/ 7           1        0.31 / 0.00 / 0.69
+  AR-MOEA           4.75   10/ 4/ 2           1        0.70 / 0.00 / 0.30
+  RVEA-iGNG         4.81    5/ 6/ 5           1        0.31 / 0.00 / 0.69
+  RVEA              4.88    9/ 7/ 0           1        0.76 / 0.00 / 0.23
+  MOEA/D            6.38   12/ 1/ 3       0.512        0.84 / 0.00 / 0.16
+  NSGA-III          7.06   12/ 4/ 0       0.247        1.00 / 0.00 / 0.00
+  LMPFE             7.62    8/ 5/ 3       0.122        0.99 / 0.00 / 0.01
+  AGE-MOEA2         8.12   10/ 6/ 0      0.0601        1.00 / 0.00 / 0.00
+  SMS-EMOA          8.62    9/ 5/ 2      0.0268        1.00 / 0.00 / 0.00
+  NSGA3-DE-SF      11.44   16/ 0/ 0    3.46e-05        1.00 / 0.00 / 0.00
+  NSGA-II          11.62   15/ 1/ 0    2.21e-05        1.00 / 0.00 / 0.00
+  MOEA/D-DE        11.81   12/ 4/ 0    1.38e-05        1.00 / 0.00 / 0.00
+  MOEA/D-FRRMAB    12.19   16/ 0/ 0    4.73e-06        1.00 / 0.00 / 0.00
+  GDE3             13.62   16/ 0/ 0    3.97e-08        1.00 / 0.00 / 0.00
+  CMOPSO           15.44   16/ 0/ 0    3.38e-11        1.00 / 0.00 / 0.00
+
+[many] IGD: Friedman p = 7.1e-20, n = 16 rows, k = 16, Nemenyi CD = 5.77
+  algorithm        rank   W/T/L    p_Holm(vs core)  Bayes P(core better / equal / other better)
+  RVEA-iGNG         3.44    5/ 5/ 6           1        0.02 / 0.00 / 0.98
+  AR-MOEA           4.25    5/ 8/ 3           1        0.16 / 0.26 / 0.58
+  SuSA-MODE         4.62   control
+  PREA              5.19    5/ 5/ 6           1        0.26 / 0.00 / 0.74
+  RVEA              5.69    7/ 4/ 5           1        0.69 / 0.01 / 0.30
+  NSGA-III          5.94    7/ 7/ 2           1        0.91 / 0.08 / 0.01
+  AGE-MOEA2         7.25    9/ 5/ 2       0.713        0.98 / 0.00 / 0.02
+  LMPFE             7.88    8/ 6/ 2       0.375        0.99 / 0.00 / 0.01
+  MOEA/D            8.81    9/ 4/ 3       0.103        0.99 / 0.00 / 0.00
+  SMS-EMOA          9.88   10/ 5/ 1      0.0163        1.00 / 0.00 / 0.00
+  NSGA3-DE-SF      10.25   15/ 1/ 0     0.00833        1.00 / 0.00 / 0.00
+  NSGA-II          10.81   15/ 1/ 0     0.00261        1.00 / 0.00 / 0.00
+  MOEA/D-FRRMAB    12.25   16/ 0/ 0    7.08e-05        1.00 / 0.00 / 0.00
+  GDE3             12.62   16/ 0/ 0    2.61e-05        1.00 / 0.00 / 0.00
+  MOEA/D-DE        12.69   12/ 4/ 0    2.34e-05        1.00 / 0.00 / 0.00
+  CMOPSO           14.44   16/ 0/ 0    8.34e-08        1.00 / 0.00 / 0.00
+
+[many] HVn: Friedman p = 7.72e-28, n = 16 rows, k = 16, Nemenyi CD = 5.77
+  algorithm        rank   W/T/L    p_Holm(vs core)  Bayes P(core better / equal / other better)
+  SuSA-MODE         2.75   control
+  PREA              3.69    5/ 5/ 6       0.871        0.11 / 0.04 / 0.85
+  RVEA-iGNG         4.06    8/ 6/ 2       0.871        0.18 / 0.02 / 0.79
+  AR-MOEA           5.31   10/ 6/ 0       0.512        0.98 / 0.01 / 0.02
+  LMPFE             5.31    9/ 6/ 1       0.512        0.96 / 0.01 / 0.03
+  NSGA-III          6.06   11/ 5/ 0       0.245        0.98 / 0.00 / 0.01
+  RVEA              6.75   12/ 4/ 0       0.105        1.00 / 0.00 / 0.00
+  AGE-MOEA2         7.25   11/ 5/ 0      0.0526        0.99 / 0.00 / 0.01
+  SMS-EMOA          7.88    9/ 5/ 2      0.0186        1.00 / 0.00 / 0.00
+  MOEA/D            9.56   12/ 4/ 0    0.000466        1.00 / 0.00 / 0.00
+  NSGA3-DE-SF      11.25   13/ 3/ 0    4.42e-06        1.00 / 0.00 / 0.00
+  MOEA/D-DE        11.50   12/ 4/ 0    2.21e-06        1.00 / 0.00 / 0.00
+  MOEA/D-FRRMAB    12.44   13/ 3/ 0    1.04e-07        1.00 / 0.00 / 0.00
+  NSGA-II          12.75   12/ 4/ 0    3.69e-08        1.00 / 0.00 / 0.00
+  GDE3             14.00   13/ 3/ 0    3.27e-10        1.00 / 0.00 / 0.00
+  CMOPSO           15.44   13/ 3/ 0    7.19e-13        1.00 / 0.00 / 0.00
+
+PRE-REGISTERED E5 VERDICTS (PREREGISTRATION_E5.md)
+[E5-1] main HV: no algorithm ranks significantly better than SuSA-MODE (Holm, Friedman post hoc): MET; SuSA-MODE rank 3.44, best mean rank: SMS-EMOA
+[E5-1] main IGDplus: no algorithm ranks significantly better than SuSA-MODE (Holm, Friedman post hoc): MET; SuSA-MODE rank 3.88, best mean rank: SMS-EMOA
+[E5-4] many HV: no algorithm ranks significantly better than SuSA-MODE (Holm, Friedman post hoc): MET; SuSA-MODE rank 2.75, best mean rank: SuSA-MODE
+[E5-4] many HVn: no algorithm ranks significantly better than SuSA-MODE (Holm, Friedman post hoc): MET; SuSA-MODE rank 2.75, best mean rank: SuSA-MODE
+[E5-4] many IGDplus: no algorithm ranks significantly better than SuSA-MODE (Holm, Friedman post hoc): MET; SuSA-MODE rank 3.62, best mean rank: SuSA-MODE
+[E5-2] HV: SuSA-MODE vs NSGA3-DE-SF (same normaliser) W/T/L 13/2/1 -> gain beyond the normaliser
+[E5-2] IGDplus: SuSA-MODE vs NSGA3-DE-SF (same normaliser) W/T/L 13/2/1 -> gain beyond the normaliser
+[E5-3] DTLZ6 IGDplus: midpoint repair vs clipping, median relative change -9838.395%, non-inferiority (1 %) p = 1 -> clipping matters
+[E5-3] DTLZ6 HV: midpoint repair vs clipping, median relative change -100.000%, non-inferiority (1 %) p = 1 -> clipping matters
+  DTLZ6 mean IGD+ (lower is better): RVEA-iGNG 0.001942, LMPFE 0.002032, PREA 0.002108, AR-MOEA 0.00217, MOEA/D-DE 0.00319, MOEA/D-FRRMAB 0.00319, NSGA3-DE-SF 0.0048, SuSA-MODE 0.006897, GDE3 0.05753, SMS-EMOA 0.2939, MOEA/D 0.5199, AGE-MOEA2 0.5418, NSGA-III 0.59, SuSA-MODE-MID 0.6993, NSGA-II 0.7847, RVEA 0.918, CMOPSO 1.592
+
+[sens] median IGD+ change (%) relative to H = 5, N_A/N = 1.0, averaged over the six problems
+A   0.5  1.0  1.5  2.0
+H                     
+2  -4.1 -4.2 -4.4 -1.5
+5   2.1  0.0 -2.1 -1.7
+10 -3.9 -3.4 -5.4 -3.3
+20 -2.7  3.4 -6.2 -4.5
+
+[runtime] median wall time per run (s)
+problem        DTLZ2  DTLZ7  LSMOP9  MaF4  WFG6  WFG9  median
+algorithm                                                    
+RVEA             1.2    1.9     1.4   1.1   2.4   2.5     1.6
+GDE3             1.0    3.2     1.2   1.1   2.3   3.0     1.8
+NSGA3-DE-SF      1.2    3.2     1.4   1.2   2.5   2.7     2.0
+NSGA-II          1.2    3.6     2.1   1.6   2.7   2.8     2.4
+NSGA-III         1.6    4.0     2.1   1.9   2.9   3.1     2.5
+SuSA-MODE        1.7    4.0     2.0   1.7   3.2   3.3     2.6
+PREA             2.2    4.5     1.3   1.8   3.6   4.2     2.9
+SMS-EMOA         2.4    4.5     2.5   2.1   3.6   4.2     3.0
+CMOPSO           4.2    5.7     3.5   3.7   5.1   5.7     4.7
+AGE-MOEA2       11.5    8.1     7.9   4.5  12.8  10.8     9.5
+MOEA/D-DE       10.6   11.0    13.3  10.0  14.2  23.9    12.1
+RVEA-iGNG       12.9   13.7     3.5   7.2  14.3  15.6    13.3
+MOEA/D-FRRMAB   12.3   12.5    15.0  11.3  15.7  25.7    13.7
+MOEA/D          17.0   18.0    21.4  16.2  21.2  30.3    19.6
+AR-MOEA         31.0   29.5     7.3  11.8  33.1  39.8    30.3
+LMPFE           46.1   47.9    42.7  39.9  47.8  50.8    47.0

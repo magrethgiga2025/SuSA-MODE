@@ -1,0 +1,154 @@
+
+===== KOA-II-SF  vs  KOA-II   [DECISION]
+--- HV: KOA-II-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 5.6e-16 -> met
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3  0.4624  0.3673        -20.56       1       tie
+  DTLZ5  0.1298    0.13        0.1996       1       tie
+ LSMOP5  0.3829  0.3929         2.616       1       tie
+   MaF2  0.2133  0.2133      0.001192       1       tie
+   MaF5   47.79   47.79      0.002061       1       tie
+   WFG2   59.44   59.44      0.003367       1       tie
+   WFG3    6.13   6.109       -0.3419       1       tie
+   WFG5    32.5   32.49      -0.03208       1       tie
+   WFG7   35.45   35.45      -0.02247       1       tie
+   WFG8   25.72   25.97        0.9683       1       tie
+--- IGDplus: KOA-II-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.0026 -> met
+problem   mean_A   mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3   0.3388   0.5866        -73.16       1       tie
+  DTLZ5 0.006451 0.006409        0.6588       1       tie
+ LSMOP5   0.2071   0.2044         1.295       1       tie
+   MaF2  0.02147   0.0215       -0.1646       1       tie
+   MaF5  0.07332  0.07337      -0.07424       1       tie
+   WFG2  0.06506  0.06506      0.006005       1       tie
+   WFG3  0.08152  0.08308        -1.916       1       tie
+   WFG5   0.1354   0.1354       0.04468       1       tie
+   WFG7  0.08298   0.0832        -0.276       1       tie
+   WFG8   0.3856   0.3721         3.513  0.5492       tie
+--- IGD: KOA-II-SF W/T/L 0/10/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.00057
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3  0.3669  0.6175        -68.32       1       tie
+  DTLZ5 0.01111 0.01104        0.6511       1       tie
+ LSMOP5  0.3243  0.3573        -10.18       1       tie
+   MaF2 0.03325 0.03321        0.1438       1       tie
+   MaF5  0.2689  0.2689       0.01241       1       tie
+   WFG2  0.1626  0.1624        0.1179       1       tie
+   WFG3  0.1036  0.1047        -1.046       1       tie
+   WFG5  0.2231  0.2231       -0.0159       1       tie
+   WFG7  0.2122  0.2121       0.05774       1       tie
+   WFG8  0.4326  0.4226         2.293       1       tie
+
+===== NSGA3-DE-SF  vs  NSGA3-DE   [reported only]
+--- HV: NSGA3-DE-SF W/T/L 1/9/0; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 7.6e-25
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3       0       0             0       1       tie
+  DTLZ5  0.1275  0.1283        0.6433 0.00345       win
+ LSMOP5  0.3656  0.3225        -11.78       1       tie
+   MaF2  0.2027  0.2025       -0.1037       1       tie
+   MaF5   46.07   46.06      -0.02518       1       tie
+   WFG2   58.55   58.56       0.03023       1       tie
+   WFG3   5.378   5.361       -0.3114       1       tie
+   WFG5    31.6   31.58      -0.07572       1       tie
+   WFG7   34.37    34.4       0.08481       1       tie
+   WFG8   23.55   23.54      -0.02037       1       tie
+--- IGDplus: NSGA3-DE-SF W/T/L 0/9/1; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.088
+problem   mean_A   mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3    68.64    73.78         -7.49 0.04286      loss
+  DTLZ5 0.009435 0.009032         4.271       1       tie
+ LSMOP5   0.1625   0.1968        -21.14       1       tie
+   MaF2  0.03399  0.03413       -0.3919       1       tie
+   MaF5   0.1099   0.1101       -0.1367       1       tie
+   WFG2  0.09259  0.09259     -0.005497       1       tie
+   WFG3   0.1851   0.1859       -0.4395       1       tie
+   WFG5   0.1552   0.1557       -0.2698       1       tie
+   WFG7   0.1084   0.1078         0.575       1       tie
+   WFG8   0.4556   0.4574       -0.3917       1       tie
+--- IGD: NSGA3-DE-SF W/T/L 0/9/1; pooled median rel. diff +0.000%; non-inferiority (margin 1%) p = 0.04
+problem  mean_A  mean_B  rel_diff_pct  p_holm outcome_B
+  DTLZ3   68.64   73.78         -7.49 0.04286      loss
+  DTLZ5 0.01237  0.0122         1.358       1       tie
+ LSMOP5  0.4318  0.4681        -8.411       1       tie
+   MaF2 0.04002 0.04019       -0.4235       1       tie
+   MaF5  0.2856  0.2863       -0.2399       1       tie
+   WFG2  0.1722  0.1736        -0.841       1       tie
+   WFG3  0.1968  0.1984       -0.8119       1       tie
+   WFG5  0.2271  0.2273      -0.08102       1       tie
+   WFG7  0.2197   0.219        0.3425  0.9036       tie
+   WFG8  0.4919  0.4939       -0.3985       1       tie
+
+===== KOA-II  vs  NSGA3-DE   [reported only]
+--- HV: KOA-II W/T/L 9/1/0; pooled median rel. diff +3.620%; non-inferiority (margin 1%) p = 8.3e-37
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3       0  0.4624           100  8.02e-05       win
+  DTLZ5  0.1275  0.1298         1.784 1.863e-08       win
+ LSMOP5  0.3656  0.3829         4.742     0.685       tie
+   MaF2  0.2027  0.2133         5.208 1.863e-08       win
+   MaF5   46.07   47.79         3.721 1.863e-08       win
+   WFG2   58.55   59.44         1.522 1.863e-08       win
+   WFG3   5.378    6.13         13.97 1.863e-08       win
+   WFG5    31.6    32.5         2.839 1.863e-08       win
+   WFG7   34.37   35.45         3.154 1.863e-08       win
+   WFG8   23.55   25.72         9.239 1.863e-08       win
+--- IGDplus: KOA-II W/T/L 9/1/0; pooled median rel. diff +30.269%; non-inferiority (margin 1%) p = 4.2e-39
+problem   mean_A   mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3    68.64   0.3388         99.51 1.863e-08       win
+  DTLZ5 0.009435 0.006451         31.63 1.863e-08       win
+ LSMOP5   0.1625   0.2071        -27.45    0.5028       tie
+   MaF2  0.03399  0.02147         36.85 1.863e-08       win
+   MaF5   0.1099  0.07332          33.3 1.863e-08       win
+   WFG2  0.09259  0.06506         29.73 1.863e-08       win
+   WFG3   0.1851  0.08152         55.96 1.863e-08       win
+   WFG5   0.1552   0.1354         12.75 1.863e-08       win
+   WFG7   0.1084  0.08298         23.49 1.863e-08       win
+   WFG8   0.4556   0.3856         15.37 1.863e-08       win
+--- IGD: KOA-II W/T/L 10/0/0; pooled median rel. diff +8.843%; non-inferiority (margin 1%) p = 1.9e-42
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3   68.64  0.3669         99.47 1.863e-08       win
+  DTLZ5 0.01237 0.01111         10.15  0.001904       win
+ LSMOP5  0.4318  0.3243         24.89  0.001904       win
+   MaF2 0.04002 0.03325          16.9 1.863e-08       win
+   MaF5  0.2856  0.2689         5.837 1.863e-08       win
+   WFG2  0.1722  0.1626         5.567 2.459e-07       win
+   WFG3  0.1968  0.1036         47.36 1.863e-08       win
+   WFG5  0.2271  0.2231         1.752 3.576e-06       win
+   WFG7  0.2197  0.2122         3.407 1.863e-08       win
+   WFG8  0.4919  0.4326         12.06 1.863e-08       win
+
+===== KOA-II-SF  vs  NSGA3-DE-SF   [reported only]
+--- HV: KOA-II-SF W/T/L 9/1/0; pooled median rel. diff +3.592%; non-inferiority (margin 1%) p = 2.6e-40
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3       0  0.3673           100 0.0002637       win
+  DTLZ5  0.1283    0.13         1.336 1.863e-08       win
+ LSMOP5  0.3225  0.3929         21.83   0.08033       tie
+   MaF2  0.2025  0.2133         5.318 1.863e-08       win
+   MaF5   46.06   47.79         3.749 1.863e-08       win
+   WFG2   58.56   59.44         1.495 1.863e-08       win
+   WFG3   5.361   6.109         13.93 1.863e-08       win
+   WFG5   31.58   32.49         2.884 1.863e-08       win
+   WFG7    34.4   35.45         3.043 1.863e-08       win
+   WFG8   23.54   25.97         10.32 1.863e-08       win
+--- IGDplus: KOA-II-SF W/T/L 9/1/0; pooled median rel. diff +31.165%; non-inferiority (margin 1%) p = 6.5e-41
+problem   mean_A   mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3    73.78   0.5866          99.2 1.863e-08       win
+  DTLZ5 0.009032 0.006409         29.05 1.863e-08       win
+ LSMOP5   0.1968   0.2044        -3.847       0.7       tie
+   MaF2  0.03413   0.0215         36.99 1.863e-08       win
+   MaF5   0.1101  0.07337         33.34 1.863e-08       win
+   WFG2  0.09259  0.06506         29.74 1.863e-08       win
+   WFG3   0.1859  0.08308         55.32 1.863e-08       win
+   WFG5   0.1557   0.1354         13.03 1.863e-08       win
+   WFG7   0.1078   0.0832         22.83 1.863e-08       win
+   WFG8   0.4574   0.3721         18.66 1.863e-08       win
+--- IGD: KOA-II-SF W/T/L 10/0/0; pooled median rel. diff +9.196%; non-inferiority (margin 1%) p = 1.8e-43
+problem  mean_A  mean_B  rel_diff_pct    p_holm outcome_B
+  DTLZ3   73.78  0.6175         99.16 1.863e-08       win
+  DTLZ5  0.0122 0.01104         9.508  0.001459       win
+ LSMOP5  0.4681  0.3573         23.66  0.001459       win
+   MaF2 0.04019 0.03321         17.37 1.863e-08       win
+   MaF5  0.2863  0.2689         6.074 1.863e-08       win
+   WFG2  0.1736  0.1624         6.465 1.863e-08       win
+   WFG3  0.1984  0.1047         47.24 1.863e-08       win
+   WFG5  0.2273  0.2231         1.816 1.062e-07       win
+   WFG7   0.219  0.2121         3.131 1.863e-08       win
+   WFG8  0.4939  0.4226         14.42 1.863e-08       win
+
+VERDICT point 4 for KOA-II: ADOPT the scale-free normaliser

@@ -1,0 +1,49 @@
+E3 PRE-REGISTERED RULES (PREREGISTRATION_E3_E4.md); primary indicators HV and IGD+, margin 1%
+
+[E3-1] survival vs parent dominance                     HV       W/T/L 1/13/2  p_NI=4.1e-37  p_sup=0.99  -> not shown
+[E3-1] survival vs parent dominance                     IGDplus  W/T/L 1/14/1  p_NI=0.043  p_sup=0.99  -> non-inferior
+   VERDICT survival vs parent dominance: NOT SHOWN
+
+[E3-1] survival vs parent non-dominance                 HV       W/T/L 13/2/1  p_NI=4.1e-60  p_sup=6.8e-46  -> superior
+[E3-1] survival vs parent non-dominance                 IGDplus  W/T/L 12/2/2  p_NI=3.6e-48  p_sup=3.5e-46  -> superior
+   VERDICT survival vs parent non-dominance: SUPERIOR
+
+[E3-1] survival vs archive entry                        HV       W/T/L 0/16/0  p_NI=1.9e-34  p_sup=0.76  -> non-inferior
+[E3-1] survival vs archive entry                        IGDplus  W/T/L 0/16/0  p_NI=5.6e-06  p_sup=0.69  -> non-inferior
+   VERDICT survival vs archive entry: NON-INFERIOR
+
+[E3-1] survival vs Tchebycheff, raw objectives          HV       W/T/L 9/6/1  p_NI=1.2e-41  p_sup=1.7e-23  -> superior
+[E3-1] survival vs Tchebycheff, raw objectives          IGDplus  W/T/L 9/6/1  p_NI=6e-34  p_sup=2.5e-31  -> superior
+   VERDICT survival vs Tchebycheff, raw objectives: SUPERIOR
+
+[E3-1] survival vs Tchebycheff, normalised objectives   HV       W/T/L 11/4/1  p_NI=8.7e-42  p_sup=8.7e-29  -> superior
+[E3-1] survival vs Tchebycheff, normalised objectives   IGDplus  W/T/L 11/4/1  p_NI=2.4e-33  p_sup=8.8e-32  -> superior
+   VERDICT survival vs Tchebycheff, normalised objectives: SUPERIOR
+
+C1 VERDICT: C1 WEAKENED: survival is not shown to be at least as good as: parent dominance.
+
+[E3-2] survival vs survival thinned to the PD count  HV       W/T/L 0/14/2  p_sup=0.76 -> not shown
+[E3-2] survival vs survival thinned to the PD count  IGDplus  W/T/L 0/15/1  p_sup=0.9 -> not shown
+[E3-2] thinned survival vs parent dominance (same count) HV       W/T/L 0/15/1  p_sup=0.43 -> not shown
+[E3-2] thinned survival vs parent dominance (same count) IGDplus  W/T/L 0/15/1  p_sup=0.81 -> not shown
+   INTERPRETATION (fixed in advance): neither explanation is supported at this sample size
+
+[E3-3] survival-adapted F/CR vs fixed F/CR  HV       W/T/L 8/7/1  p_sup=6.7e-09 -> superior
+[E3-3] survival-adapted F/CR vs fixed F/CR  IGDplus  W/T/L 6/9/1  p_sup=4.4e-12 -> superior
+
+Success density (mean share of DE offspring counted as successes per generation):
+                   succ_G  surv_G  pdom_G
+algorithm                                
+SuSA-MODE           0.204   0.204   0.100
+SuSA-MODE-PD        0.131   0.230   0.131
+SuSA-MODE-PND       0.816   0.135   0.024
+SuSA-MODE-ARC       0.172   0.203   0.096
+SuSA-MODE-TCHraw    0.476   0.143   0.029
+SuSA-MODE-TCHnorm   0.496   0.136   0.024
+SuSA-MODE-THIN      0.101   0.210   0.102
+SuSA-MODE-FIX       0.147   0.147   0.013
+
+Average ranks over the 16 problems (lower is better) and Friedman test:
+  HV       S:3.25  S-PD:2.94  S-PND:6.62  S-ARC:3.06  S-TCHraw:5.94  S-TCHnorm:5.94  S-THIN:3.38  S-FIX:4.88   Friedman p = 3.3e-07
+  IGDplus  S:3.25  S-PD:2.88  S-PND:6.19  S-ARC:3.56  S-TCHraw:5.69  S-TCHnorm:6.00  S-THIN:3.62  S-FIX:4.81   Friedman p = 2.4e-05
+  IGD      S:3.00  S-PD:3.00  S-PND:6.19  S-ARC:4.06  S-TCHraw:5.75  S-TCHnorm:5.88  S-THIN:3.88  S-FIX:4.25   Friedman p = 7.6e-05

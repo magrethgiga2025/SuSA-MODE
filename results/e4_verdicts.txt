@@ -1,0 +1,35 @@
+E4 PRE-REGISTERED RULES (PREREGISTRATION_E3_E4.md)
+
+Share of runs identical to the unscaled run in every generation, and median first differing generation:
+
+-- factors pow2
+                   identical  median_first_diff  median_dHV_%  median_dIGD+_%
+algorithm                                                                    
+SuSA-MODE                1.0                NaN        0.0000          0.0000
+SuSA-MODE-pymoo          0.0                1.0        0.1198          6.6549
+SuSA-MODE-PD             1.0                NaN        0.0000          0.0000
+SuSA-MODE-TCHraw         0.0                2.0        0.5575         21.1798
+SuSA-MODE-TCHnorm        1.0                NaN        0.0000          0.0000
+SuSA-MODE-FIX            1.0                NaN        0.0000          0.0000
+
+-- factors gen
+                   identical  median_first_diff  median_dHV_%  median_dIGD+_%
+algorithm                                                                    
+SuSA-MODE             1.0000                NaN        0.0000          0.0000
+SuSA-MODE-pymoo       0.0000                1.0        0.5920          4.2151
+SuSA-MODE-PD          0.9889              111.5        0.0000          0.0000
+SuSA-MODE-TCHraw      0.0000                2.0        0.5417         20.7718
+SuSA-MODE-TCHnorm     0.9833              223.0        0.0000          0.0000
+SuSA-MODE-FIX         1.0000                NaN        0.0000          0.0000
+
+[E4-1] SuSA-MODE bit-identical under power-of-two factors in every run: True -> MET: exact scale invariance holds for the implementation
+[E4-2] general factors, dHV: SuSA-MODE-TCHraw more scale-sensitive than SuSA-MODE?  p = 1.4e-31  (median extra change 0.542 %)  -> yes
+[E4-2] general factors, dIGDp: SuSA-MODE-TCHraw more scale-sensitive than SuSA-MODE?  p = 1.4e-31  (median extra change 20.772 %)  -> yes
+[E4-2] general factors, dHV: SuSA-MODE-pymoo more scale-sensitive than SuSA-MODE?  p = 1.4e-31  (median extra change 0.592 %)  -> yes
+[E4-2] general factors, dIGDp: SuSA-MODE-pymoo more scale-sensitive than SuSA-MODE?  p = 1.4e-31  (median extra change 4.215 %)  -> yes
+[E4-2] general factors, dHV: SuSA-MODE-PD more scale-sensitive than SuSA-MODE?  p = 0.42  (median extra change 0.000 %)  -> not shown
+[E4-2] general factors, dIGDp: SuSA-MODE-PD more scale-sensitive than SuSA-MODE?  p = 0.56  (median extra change 0.000 %)  -> not shown
+[E4-2] general factors, dHV: SuSA-MODE-TCHnorm more scale-sensitive than SuSA-MODE?  p = 0.45  (median extra change 0.000 %)  -> not shown
+[E4-2] general factors, dIGDp: SuSA-MODE-TCHnorm more scale-sensitive than SuSA-MODE?  p = 0.44  (median extra change 0.000 %)  -> not shown
+[E4-3] general factors, dHV: median change SuSA-MODE 0.000 %  vs fixed F/CR 0.000 % (reported)
+[E4-3] general factors, dIGDp: median change SuSA-MODE 0.000 %  vs fixed F/CR 0.000 % (reported)

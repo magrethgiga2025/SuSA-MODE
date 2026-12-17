@@ -1,0 +1,12 @@
+[1920/1920] elapsed=4.2min est_remaining=0.0min last=WFG9/KOA-II-SBXonly/seed30 status=ok
+
+Done. Total wall time: 4.2 minutes.
+Raw results written incrementally to: ~/KOA-Reproducibility-Package/code/results/raw_runs.csv
+original kept as ~/KOA-Reproducibility-Package/code/results/raw_runs_v1_random_fronts.csv
+removed 1920 WFG rows; rerunning them
+problem  status
+WFG1     ok        480
+WFG4     ok        480
+WFG6     ok        480
+WFG9     ok        480
+dtype: int64

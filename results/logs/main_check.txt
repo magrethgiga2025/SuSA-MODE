@@ -1,0 +1,23 @@
+Wine   SuSA-MODE                                      ok    evals=500 front=5 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.111 t=3.8s 
+Wine   SuSA-MODE+AFFG-filter-band-0.2-0.1             ok    evals=500 front=6 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.056 t=3.8s 
+Wine   SuSA-MODE+AFFG-filter-band-0.2-0.1-population  ok    evals=500 front=7 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.056 t=3.6s 
+Wine   SuSA-MODE+AFFG-filter-band-0.2-0.1-shuffled    ok    evals=500 front=7 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.056 t=3.7s 
+Wine   SuSA-MODE-DEonly                               ok    evals=500 front=7 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.056 t=4.7s 
+Wine   SuSA-MODE-SBXonly                              ok    evals=500 front=7 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.111 t=5.0s 
+Wine   NSGA-II                                        ok    evals=500 front=7 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.056 t=3.9s 
+Wine   GDE3                                           ok    evals=500 front=4 knee=2 test=0.130 svm=0.148 rf=0.148 vote=0.111 t=3.9s 
+Wine   SMS-EMOA                                       ok    evals=500 front=5 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.111 t=3.2s 
+Wine   SparseEA                                       ok    evals=500 front=5 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.056 t=4.8s 
+Wine   SparseEA-SI                                    ok    evals=500 front=5 knee=2 test=0.056 svm=0.074 rf=0.056 vote=0.056 t=4.5s 
+colon  SuSA-MODE                                      ok    evals=500 front=9 knee=18 test=0.421 svm=0.421 rf=0.158 vote=0.579 t=6.5s 
+colon  SuSA-MODE+AFFG-filter-band-0.2-0.1             ok    evals=500 front=7 knee=24 test=0.211 svm=0.474 rf=0.421 vote=0.368 t=5.4s 
+colon  SuSA-MODE+AFFG-filter-band-0.2-0.1-population  ok    evals=500 front=7 knee=43 test=0.316 svm=0.316 rf=0.263 vote=0.263 t=5.7s 
+colon  SuSA-MODE+AFFG-filter-band-0.2-0.1-shuffled    ok    evals=500 front=7 knee=10 test=0.421 svm=0.474 rf=0.474 vote=0.632 t=5.1s 
+colon  SuSA-MODE-DEonly                               ok    evals=500 front=8 knee=10 test=0.421 svm=0.474 rf=0.474 vote=0.579 t=5.3s 
+colon  SuSA-MODE-SBXonly                              ok    evals=500 front=10 knee=18 test=0.421 svm=0.421 rf=0.158 vote=0.579 t=5.7s 
+colon  NSGA-II                                        ok    evals=500 front=9 knee=22 test=0.526 svm=0.316 rf=0.421 vote=0.526 t=5.3s 
+colon  GDE3                                           ok    evals=500 front=7 knee=18 test=0.421 svm=0.421 rf=0.158 vote=0.474 t=6.8s 
+colon  SMS-EMOA                                       ok    evals=500 front=8 knee=10 test=0.421 svm=0.474 rf=0.474 vote=0.526 t=5.5s 
+colon  SparseEA                                       ok    evals=500 front=5 knee=17 test=0.526 svm=0.316 rf=0.421 vote=0.368 t=15.5s 
+colon  SparseEA-SI                                    ok    evals=500 front=5 knee=2 test=0.263 svm=0.263 rf=0.263 vote=0.211 t=14.6s 
+ALL OK

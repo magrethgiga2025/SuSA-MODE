@@ -1,0 +1,32 @@
+pymoo WFG has _positional_to_optimal: True
+
+problem   pymoo front same in two processes?   fixed front: points, check
+ZDT1           same
+ZDT2           same
+ZDT3           same
+DTLZ1          same
+DTLZ2          same
+DTLZ4          same
+DTLZ6          same
+DTLZ7          same
+WFG1      DIFFERENT    2951 pts  deterministic=True  pymoo->fixed mean 0.0348 max 0.158  (fixed spacing 0.0274)  pymoo pts dominated by fixed front 0%
+WFG4      DIFFERENT    5050 pts  deterministic=True  pymoo->fixed mean 0.0247 max 0.0568  (fixed spacing 0.06)  pymoo pts dominated by fixed front 0%  sphere residual of pymoo pts 3.3e-16
+WFG6      DIFFERENT    5050 pts  deterministic=True  pymoo->fixed mean 0.0264 max 0.058  (fixed spacing 0.06)  pymoo pts dominated by fixed front 0%  sphere residual of pymoo pts 2.2e-16
+WFG9           same    5050 pts  deterministic=True  pymoo->fixed mean 0.0248 max 0.0569  (fixed spacing 0.06)  pymoo pts dominated by fixed front 0%  sphere residual of pymoo pts 4.4e-16
+LSMOP1         same
+LSMOP9         same
+MaF4           same
+MaF7           same
+DTLZ3          same
+DTLZ5          same
+WFG2      DIFFERENT    1012 pts  deterministic=True  pymoo->fixed mean 0.224 max 1.91  (fixed spacing 0.037)  pymoo pts dominated by fixed front 33%
+WFG3      DIFFERENT    2197 pts  deterministic=True  pymoo->fixed mean 0.00173 max 0.0154  (fixed spacing 0.00106)  pymoo pts dominated by fixed front 0%
+WFG5      DIFFERENT    5050 pts  deterministic=True  pymoo->fixed mean 0.0264 max 0.0584  (fixed spacing 0.06)  pymoo pts dominated by fixed front 0%  sphere residual of pymoo pts 1.1e-14
+WFG7      DIFFERENT    5050 pts  deterministic=True  pymoo->fixed mean 0.0265 max 0.0607  (fixed spacing 0.06)  pymoo pts dominated by fixed front 0%  sphere residual of pymoo pts 3.3e-16
+WFG8      DIFFERENT    5050 pts  deterministic=True  pymoo->fixed mean 0.0264 max 0.0619  (fixed spacing 0.06)  pymoo pts dominated by fixed front 0%  sphere residual of pymoo pts 3.3e-15
+LSMOP5         same
+MaF2           same
+MaF5           same
+
+writing fixed fronts to ~/KOA-Reproducibility-Package/code/results/fronts
+done

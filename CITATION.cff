@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SuSA-MODE: reproducibility package"
+type: software
+authors:
+  - given-names: Magreth Dunstan
+    family-names: Giga
+    affiliation: "Mbeya University of Science and Technology, Tanzania; University of Kerala, India"
+  - given-names: Vinod Chandra
+    family-names: S.S.
+    affiliation: "University of Kerala, India"
+  - given-names: Fredrick
+    family-names: Ojija
+    affiliation: "Mbeya University of Science and Technology, Tanzania"
+  - given-names: Kumar
+    family-names: Gaurav
+    affiliation: "Manipal University Jaipur, India"
+license: MIT
+preferred-citation:
+  type: article
+  title: "SuSA-MODE: Learning operator and parameter control from a scale-invariant survival signal in multi-objective differential evolution"
+  authors:
+    - given-names: Magreth Dunstan
+      family-names: Giga
+    - given-names: Vinod Chandra
+      family-names: S.S.
+    - given-names: Fredrick
+      family-names: Ojija
+    - given-names: Kumar
+      family-names: Gaurav
+  status: submitted

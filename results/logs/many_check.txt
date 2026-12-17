@@ -1,0 +1,16 @@
+DTLZ2  M= 3  same       points   136
+DTLZ2  M= 5  same       points  1001
+DTLZ2  M= 8  same       points  1716
+DTLZ2  M=10  same       points  2002
+DTLZ7  M= 3  same       points  9409
+DTLZ7  M= 5  same       points  1000
+DTLZ7  M= 8  same       points  1000
+DTLZ7  M=10  same       points  1000
+WFG4   M= 3  same       points   136  sphere residual 4.4e-16  max [2.0, 4.0, 6.0]
+WFG4   M= 5  same       points  1001  sphere residual 4.4e-16  max [2.0, 4.0, 6.0, 8.0, 10.0]
+WFG4   M= 8  same       points  1716  sphere residual 5.6e-16  max [2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0]
+WFG4   M=10  same       points  2002  sphere residual 4.4e-16  max [2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0, 20.0]
+MaF4   M= 3  same       points  1035
+MaF4   M= 5  same       points  1001
+MaF4   M= 8  same       points  1716
+MaF4   M=10  same       points  2002

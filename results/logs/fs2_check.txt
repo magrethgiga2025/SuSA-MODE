@@ -1,0 +1,77 @@
+downloaded colon        from https://jundongl.github.io/scikit-feature/files/datasets/colon.mat
+downloaded ALLAML       from https://jundongl.github.io/scikit-feature/files/datasets/ALLAML.mat
+downloaded GLIOMA       from https://jundongl.github.io/scikit-feature/files/datasets/GLIOMA.mat
+downloaded Prostate_GE  from https://jundongl.github.io/scikit-feature/files/datasets/Prostate_GE.mat
+downloaded lung         from https://jundongl.github.io/scikit-feature/files/datasets/lung.mat
+downloaded SMK_CAN_187  from https://jundongl.github.io/scikit-feature/files/datasets/SMK_CAN_187.mat
+downloaded TOX_171      from https://jundongl.github.io/scikit-feature/files/datasets/TOX_171.mat
+downloaded CLL_SUB_111  from https://jundongl.github.io/scikit-feature/files/datasets/CLL_SUB_111.mat
+downloaded lymphoma     from https://jundongl.github.io/scikit-feature/files/datasets/lymphoma.mat
+downloaded nci9         from https://jundongl.github.io/scikit-feature/files/datasets/nci9.mat
+colon        samples    62  features   2000  classes   2  missing 0  smallest class 22
+ALLAML       samples    72  features   7129  classes   2  missing 0  smallest class 25
+GLIOMA       samples    50  features   4434  classes   4  missing 0  smallest class 7
+Prostate_GE  samples   102  features   5966  classes   2  missing 0  smallest class 50
+lung         samples   203  features   3312  classes   5  missing 0  smallest class 6
+SMK_CAN_187  samples   187  features  19993  classes   2  missing 0  smallest class 90
+TOX_171      samples   171  features   5748  classes   4  missing 0  smallest class 39
+CLL_SUB_111  samples   111  features  11340  classes   3  missing 0  smallest class 11
+Dermatology  samples   366  features     34  classes   6  missing 8  smallest class 20
+LSVT         samples   126  features    310  classes   2  missing 0  smallest class 42
+lymphoma     samples    96  features   4026  classes   9  missing 0  smallest class 2
+nci9         samples    60  features   9712  classes   9  missing 0  smallest class 2
+~/magreth/lib/python3.12/site-packages/sklearn/model_selection/_split.py:812: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=2.
+  warnings.warn(
+~/magreth/lib/python3.12/site-packages/sklearn/model_selection/_split.py:812: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=2.
+  warnings.warn(
+~/magreth/lib/python3.12/site-packages/sklearn/model_selection/_split.py:812: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=2.
+  warnings.warn(
+~/KOA-Reproducibility-Package/code/check_fs2.py:55: RuntimeWarning: Mean of empty slice
+  + (f"eff_n {t.trace['eff_n'][0]:.1f} -> {t.trace['eff_n'][-1]:.1f}  acc_on {np.nanmean(t.trace['acc_on']):.2f}" if t else "no AFFG"))
+== datasets (raw, missing values kept) ==
+  Wine         n=  178 D=    13 C=  3 missing=    0 min_class=48
+  Vehicle      n=  845 D=    18 C=  4 missing=    0 min_class=199
+  WDBC         n=  569 D=    30 C=  2 missing=    0 min_class=212
+  Ionosphere   n=  351 D=    34 C=  2 missing=    0 min_class=126
+  SPECTF       n=  267 D=    44 C=  2 missing=    0 min_class=55
+  Sonar        n=  208 D=    60 C=  2 missing=    0 min_class=97
+  Digits       n= 1797 D=    64 C= 10 missing=    0 min_class=174
+  Libras       n=  360 D=    90 C= 15 missing=    0 min_class=24
+  HillValley   n=  606 D=   100 C=  2 missing=    0 min_class=301
+  Musk1        n=  476 D=   166 C=  2 missing=    0 min_class=207
+  Semeion      n= 1593 D=   256 C= 10 missing=    0 min_class=155
+  Arrhythmia   n=  452 D=   279 C= 13 missing=    0 min_class=2
+  Madelon      n= 2600 D=   500 C=  2 missing=    0 min_class=1300
+  colon        n=   62 D=  2000 C=  2 missing=    0 min_class=22
+  ALLAML       n=   72 D=  7129 C=  2 missing=    0 min_class=25
+  GLIOMA       n=   50 D=  4434 C=  4 missing=    0 min_class=7
+  Prostate_GE  n=  102 D=  5966 C=  2 missing=    0 min_class=50
+  lung         n=  203 D=  3312 C=  5 missing=    0 min_class=6
+  SMK_CAN_187  n=  187 D= 19993 C=  2 missing=    0 min_class=90
+  TOX_171      n=  171 D=  5748 C=  4 missing=    0 min_class=39
+  CLL_SUB_111  n=  111 D= 11340 C=  3 missing=    0 min_class=11
+  Dermatology  n=  366 D=    34 C=  6 missing=    8 min_class=20
+  LSVT         n=  126 D=   310 C=  2 missing=    0 min_class=42
+  lymphoma     n=   96 D=  4026 C=  9 missing=    0 min_class=2
+  nci9         n=   60 D=  9712 C=  9 missing=    0 min_class=2
+
+== leak-free protocol (Arrhythmia has missing values) ==
+  Arrhythmia: outer split 316/136; 2 inner folds with [158, 158] training rows; missing values in raw data: 0; imputation means differ between whole data and training set: True
+  sparse start: subset sizes 1..28 (D = 279); same start for seed 1 twice: True
+  10.3 ms per evaluation -> about 1.7 min per run of 10,000 evaluations
+  Wine: outer split 124/54; 5 inner folds with [99, 99, 99, 99, 100] training rows; missing values in raw data: 0; imputation means differ between whole data and training set: True
+  sparse start: subset sizes 1..5 (D = 13); same start for seed 1 twice: True
+  13.9 ms per evaluation -> about 2.3 min per run of 10,000 evaluations
+
+== timing on the pilot datasets ==
+  Dermatology    13.7 ms/eval -> about   2.3 min per run
+  LSVT           14.5 ms/eval -> about   2.4 min per run
+  lymphoma        6.4 ms/eval -> about   1.1 min per run
+  nci9            6.5 ms/eval -> about   1.1 min per run
+
+== one short AFFG run (Wine, 10 generations) ==
+  SuSA-MODE                          evals 1000  no AFFG
+  SuSA-MODE+AFFG-filter-sc-0.1-0.1   evals 1000  eff_n 13.0 -> 8.4  acc_on 0.86
+  SuSA-MODE+AFFG-pbil-raw-0.2-0.1    evals 1000  eff_n 13.0 -> 5.6  acc_on nan
+
+CHECK DONE
